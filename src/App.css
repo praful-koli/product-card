@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.app {
+  padding: 40px 20px 60px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 4rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 36px;
+  font-family: 'Bangers', cursive ;
+  letter-spacing: 6px;
+  text-shadow:
+    4px 4px 0 rgba(0,0,0,0.3),
+    0 0 80px rgba(206, 170, 12, 0.409);
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
